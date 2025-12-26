@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Kelas X NKPI 2</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:white;
+  text-align:center;
+}
+h1{
+  margin:30px 0;
+  animation:judul 1s;
+}
+.container{
+  width:90%;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.box{
+  background:rgba(255,255,255,0.15);
+  padding:30px;
+  border-radius:15px;
+  animation:zoom 0.8s forwards;
+}
+.box a{
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+  font-weight:bold;
+}
+@keyframes zoom{
+  from{opacity:0;transform:scale(0.7);}
+  to{opacity:1;transform:scale(1);}
+}
+@keyframes judul{
+  from{opacity:0;transform:translateY(-40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+footer{
+  margin-top:30px;
+  padding:15px;
+  background:rgba(0,0,0,0.4);
+}
+  .logo{
+  width:90px;
+  margin-bottom:10px;
+  animation: fadeDown 1s;
+}
+
+@keyframes fadeDown{
+  from{opacity:0; transform:translateY(-20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+<div class="header">
+  <img src="logo.png" class="logo" alt="Logo Sekolah">
+  <h1>KELAS X NKPI 2</h1>
+  <span class="line"></span>
+  <p class="sekolah">SMK Negeri 1 Giritontro</p>
+</div>
+
+<div class="container">
+  <div class="box"><a href="profil.html">Profil Kelas</a></div>
+  <div class="box"><a href="jadwal.html">Jadwal Pelajaran</a></div>
+  <div class="box"><a href="struktur.html">Struktur Kelas</a></div>
+  <div class="box"><a href="anggota.html">Anggota Kelas</a></div>
+  <div class="box"><a href="galeri.html">Galeri Kegiatan</a></div>
+  <div class="box"><a href="kontak.html">Kontak</a></div>
+</div>
+
+</body>
+<footer class="footer">
+  © 2025 Web Kelas X NKPI 2
+</footer>
+</html>
+<style>
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 15px 0;
+  color: #ffffff;
+  font-size: 14px;
+  background: transparent;
+}
+</style><
